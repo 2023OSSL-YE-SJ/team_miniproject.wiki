@@ -16,5 +16,5 @@
 
 ## [3. 디자인](링크)
 
-##[4. 회고](https://github.com/2023OSSL-YE-SJ/team_miniproject/wiki)
+## [4. 회고](https://github.com/2023OSSL-YE-SJ/team_miniproject/wiki)
 ### [made by](링크)
