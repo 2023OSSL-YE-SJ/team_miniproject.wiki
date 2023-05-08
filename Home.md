@@ -1,4 +1,4 @@
-[2022_01 OSS MiniProject](위키 링크)
+[2022_01 OSS MiniProject](https://github.com/2023OSSL-YE-SJ/team_miniproject/wiki)
 [간단한 사용법으로 빠르게 주문을 해보세요](링크)
 [목차](링크)
 [Home](링크)
@@ -12,5 +12,5 @@
 [협업_컨벤션](링크)
 [프로젝트_참여자](링크)
 [3. 디자인](링크)
-[4. 회고](위키 링크)
+[4. 회고](https://github.com/2023OSSL-YE-SJ/team_miniproject/wiki)
 [made by](링크)
