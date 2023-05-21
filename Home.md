@@ -9,7 +9,7 @@
 >[MD_사용자_가이드   ](링크)      
 
 ### 2. 협업
->[개발일지   ](링크)   
+>[개발일지   ](https://github.com/2023OSSL-YE-SJ/team_miniproject/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)   
 >[협업_컨벤션   ](링크)   
 >[프로젝트_참여자   ](링크)   
 
