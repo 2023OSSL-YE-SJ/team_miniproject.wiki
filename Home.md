@@ -13,7 +13,7 @@
 >- [프로젝트_참여자   ](https://github.com/2023OSSL-YE-SJ/team_miniproject/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EC%B0%B8%EC%97%AC%EC%9E%90)   
 
 ## 3. 디자인
->- [UX   ](링크)   
+>- [UX   ](https://github.com/2023OSSL-YE-SJ/team_miniproject/wiki/UX)   
 
 ## 4.회고   
 >- [회고   ](https://github.com/2023OSSL-YE-SJ/team_miniproject/wiki)     
