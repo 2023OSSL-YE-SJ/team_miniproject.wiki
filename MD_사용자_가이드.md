@@ -1,7 +1,7 @@
 ![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/ba59d984-89c1-4a5c-ab95-2200a9c3c4da)
 
 
-#### 관리자용 메뉴 함수int adminMenu();
+## 🥗관리자용 메뉴 함수int adminMenu();🥗
 ![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/1212d58e-e714-4f5d-bb8b-09d503ba5d18)
 * 처음으로 프로그램을 시작할 때 사용자 모드로 접속하였을 때 사용자용 메뉴얼만 출력되도록 도와주는 함수. 
 * 직원이나 관계자만 이용해 주세요!!:)
