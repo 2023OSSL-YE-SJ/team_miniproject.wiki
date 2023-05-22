@@ -10,6 +10,10 @@
 ## 🥗사용자용 메뉴 함수 int userMenu();🥗
 ![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/1212d58e-e714-4f5d-bb8b-09d503ba5d18)
 * 처음으로 프로그램을 시작할 때 사용자용 메뉴얼만 출력되도록 도와주는 함수
+* 주문하고 싶은 사람은 누구나 이용 가능합니다~
+
+
+
 
 #### 🥗int selectCategory(); //  메뉴 종류 고르는 함수🥗
 #### 🥗int getCalorie(); // 칼로리 입력 받는 함수🥗
