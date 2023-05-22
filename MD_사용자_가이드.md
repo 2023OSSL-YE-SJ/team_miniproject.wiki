@@ -35,26 +35,29 @@
 * 구매 목록을 출력하는 함수
 * 총 구매한 상품의 개수와 가격까지도 출력하여준다.
 * 한눈에 무엇을 선택했는지 보기 편리하다. 
-
-
-
-
-
-
-
-
-## 🥗int updateProduct(Product *p);              // 제품을 수정하는 함수 => 구매 목록 수정🥗
-
-
-
-
-
-
-
-
-
-## 🥗int deleteProduct(Product *p[], int count); // 제품을 삭제하는 함수 => 구매 취소 [환불]🥗
-## 🥗void saveProduct(Product *p[], int count);  //데이터를 파일에 저장 하는 함수🥗
+## 🥗제품을 수정하는 함수 int updateProduct(Product *p);🥗
+![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/233327f8-9d7a-4f0b-8b31-a4bdeb6a725d)
+* 제품을 수정하는 함수
+* 제품의 이름과 제품의 정보를 수정할 수 있다. 
+## 🥗제품을 삭제하는 함수 int deleteProduct(Product *p[], int count);🥗
+![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/2b2bc189-1b0d-465c-a682-fdd6680b5dc8)
+* 제품을 삭제할 수 있는 함수
+* 더 이상 판매하지 못하는 제품이 있을 때 삭제하세요!
+* 인기가 없는 제품들은 삭제할 수 있습니다. 
+## 🥗데이터를 파일에 저장하는 함수 void saveProduct(Product *p[], int count);  //데이터를 파일에 저장 하는 함수🥗
+![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/bd6057a0-9f13-4e1f-94ff-88452b6be296)
+* 데이터를 저장하는 함수
+* 메뉴를 추가하거나 수정하거나 삭제할 때 변경 내용을 저장하는 함수
+* 저장하기를 하지 않으면 변경 전의 상태가 유지되니 유의하시오. 
 ## 🥗int loadProduct(Product **p);               // 저장된 데이터를 불러오는 함수🥗
-## 🥗int selectDataNo(Product *p[], int count);  // 수정, 삭제 할 번호 선택하는 함수🥗
+![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/92e0c706-4b64-493f-a438-9a974759c94c)
+* 저장되어 있는 데이터를 불러오는 함수이다. 
+## 🥗수정, 삭제 할 번호를 선택하는 함수 int selectDataNo(Product *p[], int count);🥗
+![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/e1f60cb4-017b-435a-96de-a21ce11862f5)
+![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/0fa72082-0c1d-4e8a-88b4-47bfcd515cb6)
+* 수정/삭제할 메뉴의 번호를 선택할 수 있는 함수
+* 원하는 메뉴만을 선택하여 수정하거나 삭제할 수 있습니다. 
 ## 🥗void listProduct(Product *p[], int count);  // 제품 리스트 출력🥗
+![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/30b1085b-6dfc-4d0e-8bfa-c335b6ce4841)
+* 현재 저장되어 있는 모든 제품의 리스트를 출력하여주는 함수
+* 종류와 상관 없이 모든 메뉴의 상품들을 볼 수 있다. 
