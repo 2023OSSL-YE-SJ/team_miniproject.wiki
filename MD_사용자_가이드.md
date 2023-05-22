@@ -2,7 +2,7 @@
 
 ## 🥗 관리자/사용자 모드를 구분할 수 있는 함수 int selectMode();🥗
 ![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/70f0cf4f-16f5-454d-a2b4-510ec61c843b)
-*처음 접속하였을 때 관리자 모드인지 사용자 모드인지 선택할 수 있는 함수
+* 처음 접속하였을 때 관리자 모드인지 사용자 모드인지 선택할 수 있는 함수
 ## 🥗관리자용 메뉴 함수 int adminMenu();🥗
 ![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/3cf4a69d-fb68-4f32-9411-73a4aca92269)
 * 처음으로 프로그램을 시작할 때 관리자 모드로 접속하였을 때 관리자용 메뉴얼만 출력되도록 도와주는 함수. 
