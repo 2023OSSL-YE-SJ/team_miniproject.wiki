@@ -25,14 +25,34 @@
 * 자신이 고른 메뉴에 한정되어
 * 자신이 지정한 칼로리 이하의 음식을 출력하여 준다. 
 * 원하는 칼로리를 지정하여주세요!
+## 🥗메뉴를 추가하는 함수 int createProduct(Product *p);🥗
+![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/c2b627b0-94ff-426f-90d8-38ba173f0fc1)
+* 기존에 있는 메뉴가 아닌 새로운 메뉴를 추가하는 함수
+* 메뉴가 속해있는 종류와, 가격, 칼로리 등의 정보도 함께 추가할 수 있다. 
+* 새로운 메뉴가 만들어졌다면 언제든지 추가하세요!!
+## 🥗 (제품 출력) 구매 목록을 확인할 수 있게 하는 함수 void readProduct(Product *p);🥗
+![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/06598e18-052e-4b64-8759-49eec215ef51)
+* 구매 목록을 출력하는 함수
+* 총 구매한 상품의 개수와 가격까지도 출력하여준다.
+* 한눈에 무엇을 선택했는지 보기 편리하다. 
 
 
 
 
 
-## 🥗int createProduct(Product *p);              // 제품을 추가하는 함수 => 메뉴 선택🥗
-## 🥗void readProduct(Product *p);               // 하나의 제품 출력 함수 => 구매 목록 보기🥗
+
+
+
 ## 🥗int updateProduct(Product *p);              // 제품을 수정하는 함수 => 구매 목록 수정🥗
+
+
+
+
+
+
+
+
+
 ## 🥗int deleteProduct(Product *p[], int count); // 제품을 삭제하는 함수 => 구매 취소 [환불]🥗
 ## 🥗void saveProduct(Product *p[], int count);  //데이터를 파일에 저장 하는 함수🥗
 ## 🥗int loadProduct(Product **p);               // 저장된 데이터를 불러오는 함수🥗
