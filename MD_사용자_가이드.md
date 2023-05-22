@@ -11,12 +11,20 @@
 ![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/1212d58e-e714-4f5d-bb8b-09d503ba5d18)
 * 처음으로 프로그램을 시작할 때 사용자용 메뉴얼만 출력되도록 도와주는 함수
 * 주문하고 싶은 사람은 누구나 이용 가능합니다~
+## 🥗메뉴 종류를 고르는 함수 int selectCategory();🥗
+![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/5c23655a-88f7-495f-b616-ccffc84419d5)
+* 메뉴의 종류를 고를 수 있는 함수
+* 5가지의 종류중에 자신이 원하는 메뉴에 더 쉽게 접근할 수 있도록! 한다. 
+## 🥗칼로리 입력을 받는 함수 int getCalorie();🥗
+![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/c439e5bf-07e1-4e0a-a497-0ee5dab93ac4)
+* 원하는 칼로리 이하의 음식만을 출력하는 함수 
+* 자신이 고른 메뉴에 한정되어
+* 자신이 지정한 칼로리 이하의 음식을 출력하여 준다. 
 
 
 
 
-## 🥗int selectCategory(); //  메뉴 종류 고르는 함수🥗
-## 🥗int getCalorie(); // 칼로리 입력 받는 함수🥗
+
 ## 🥗Product * selectProduct(Product *p[], int productMenu, int calorie); // 사용자가 선택한 메뉴 종류와 칼로리 제한에 맞는 제품을 메뉴 목록에서 찾아 반환하는 함수🥗
 ## 🥗int createProduct(Product *p);              // 제품을 추가하는 함수 => 메뉴 선택🥗
 ## 🥗void readProduct(Product *p);               // 하나의 제품 출력 함수 => 구매 목록 보기🥗
