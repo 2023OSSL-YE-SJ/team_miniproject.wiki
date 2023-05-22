@@ -16,16 +16,20 @@
 * 메뉴의 종류를 고를 수 있는 함수
 * 5가지의 종류중에 자신이 원하는 메뉴에 더 쉽게 접근할 수 있도록! 한다. 
 ## 🥗칼로리 입력을 받는 함수 int getCalorie();🥗
+![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/41c336dc-dc70-40e8-baab-5dc1129bcc8d)
+* 원하는 칼로리를 지정할 수 있는 함수
+* 다이어트 중 힘든 칼로리 계산, 바로 도와드립니다. 
+## 🥗선택한 음식의 종류와 칼로리에 따라 제품을 메뉴 목록에서 찾아 반환하는 함수 Product * selectProduct(Product *p[], int productMenu, int calorie); 🥗
 ![image](https://github.com/2023OSSL-YE-SJ/team_miniproject/assets/131163879/c439e5bf-07e1-4e0a-a497-0ee5dab93ac4)
 * 원하는 칼로리 이하의 음식만을 출력하는 함수 
 * 자신이 고른 메뉴에 한정되어
 * 자신이 지정한 칼로리 이하의 음식을 출력하여 준다. 
+* 원하는 칼로리를 지정하여주세요!
 
 
 
 
 
-## 🥗Product * selectProduct(Product *p[], int productMenu, int calorie); // 사용자가 선택한 메뉴 종류와 칼로리 제한에 맞는 제품을 메뉴 목록에서 찾아 반환하는 함수🥗
 ## 🥗int createProduct(Product *p);              // 제품을 추가하는 함수 => 메뉴 선택🥗
 ## 🥗void readProduct(Product *p);               // 하나의 제품 출력 함수 => 구매 목록 보기🥗
 ## 🥗int updateProduct(Product *p);              // 제품을 수정하는 함수 => 구매 목록 수정🥗
